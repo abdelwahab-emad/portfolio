@@ -1,1 +1,25 @@
-{"updated":"2026-12-09","codeforces":{"rating":1688,"maxRating":1715,"rank":"expert","contests":107,"bestRank":86,"solved":2600},"leetcode":{"solved":137,"easy":43,"medium":76,"hard":18,"contestRating":1786,"contests":2},"atcoder":{"rating":1072,"ratedMatches":22,"solved":216,"color":"green"}}
+{
+  "updated": "2026-12-11",
+  "codeforces": {
+    "rating": 1688,
+    "maxRating": 1715,
+    "rank": "expert",
+    "contests": 107,
+    "bestRank": 86,
+    "solved": 1617
+  },
+  "leetcode": {
+    "solved": 139,
+    "easy": 44,
+    "medium": 77,
+    "hard": 18,
+    "contestRating": 1837,
+    "contests": 3
+  },
+  "atcoder": {
+    "rating": 1072,
+    "ratedMatches": 22,
+    "solved": 216,
+    "color": "green"
+  }
+}
