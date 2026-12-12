@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "codeforces": {
     "rating": 1688,
     "maxRating": 1715,
     "rank": "expert",
     "contests": 107,
     "bestRank": 86,
-    "solved": 1620
+    "solved": 1623
   },
   "leetcode": {
-    "solved": 139,
+    "solved": 141,
     "easy": 44,
-    "medium": 77,
+    "medium": 79,
     "hard": 18,
     "contestRating": 1837,
     "contests": 3
