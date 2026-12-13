@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "codeforces": {
     "rating": 1688,
     "maxRating": 1715,
     "rank": "expert",
     "contests": 107,
     "bestRank": 86,
-    "solved": 1623
+    "solved": 1624
   },
   "leetcode": {
     "solved": 141,
@@ -17,8 +17,8 @@
     "contests": 3
   },
   "atcoder": {
-    "rating": 1072,
-    "ratedMatches": 22,
+    "rating": 1150,
+    "ratedMatches": 23,
     "solved": 216,
     "color": "green"
   }
