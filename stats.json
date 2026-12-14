@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "codeforces": {
     "rating": 1688,
     "maxRating": 1715,
@@ -17,7 +17,7 @@
     "contests": 3
   },
   "atcoder": {
-    "rating": 1150,
+    "rating": 1160,
     "ratedMatches": 23,
     "solved": 216,
     "color": "green"
