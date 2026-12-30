@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "codeforces": {
     "rating": 1688,
     "maxRating": 1715,
@@ -9,10 +9,10 @@
     "solved": 1630
   },
   "leetcode": {
-    "solved": 149,
+    "solved": 150,
     "easy": 48,
     "medium": 83,
-    "hard": 18,
+    "hard": 19,
     "contestRating": 1837,
     "contests": 3
   },
